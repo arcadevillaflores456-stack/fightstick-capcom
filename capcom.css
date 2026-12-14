@@ -1,0 +1,61 @@
+/* Skin Capcom CPS-2 (6 botones + 1 Start) sobre tema Fight Stick */
+.controller.fight-stick {
+    background: linear-gradient(135deg, #1b2845 0%, #274060 70%, #1b2845 100%) !important;
+    border: 4px solid #e63946 !important;
+    border-radius: 16px !important;
+    box-shadow: inset 0 0 0 3px #ffb703 !important;
+}
+
+/* Ocultar Back/Select y los 2 botones extra de la derecha (L1/LB y L2/LT) */
+.controller.fight-stick .back,
+.controller.fight-stick .bumper.left,
+.controller.fight-stick .trigger.left {
+    display: none !important;
+}
+
+/* Botón Start único */
+.controller.fight-stick .start {
+    background: #f1faee !important;
+    border: 3px solid #1d3557 !important;
+    border-radius: 50% !important;
+}
+.controller.fight-stick .start.pressed {
+    background: #ffb703 !important;
+    transform: translateY(2px);
+}
+
+/* Fila superior Capcom: Golpes (LP, MP, HP) -> X, Y, R1/RB */
+.controller.fight-stick .x {
+    background: #e63946 !important; /* Rojo - Golpe débil */
+    border: 3px solid #ffffff !important;
+}
+.controller.fight-stick .y {
+    background: #ffb703 !important; /* Amarillo - Golpe medio */
+    border: 3px solid #ffffff !important;
+}
+.controller.fight-stick .bumper.right {
+    background: #219ebc !important; /* Azul - Golpe fuerte */
+    border: 3px solid #ffffff !important;
+}
+
+/* Fila inferior Capcom: Patadas (LK, MK, HK) -> A, B, R2/RT */
+.controller.fight-stick .a {
+    background: #2a9d8f !important; /* Verde - Patada débil */
+    border: 3px solid #ffffff !important;
+}
+.controller.fight-stick .b {
+    background: #fb8500 !important; /* Naranja - Patada media */
+    border: 3px solid #ffffff !important;
+}
+.controller.fight-stick .trigger.right {
+    background: #8338ec !important; /* Morado - Patada fuerte */
+    border: 3px solid #ffffff !important;
+}
+
+/* Efecto al presionar cualquiera de los 6 botones */
+.controller.fight-stick .button.pressed,
+.controller.fight-stick .bumper.pressed,
+.controller.fight-stick .trigger.pressed {
+    filter: brightness(1.35) !important;
+    transform: translateY(3px) scale(0.96) !important;
+}
